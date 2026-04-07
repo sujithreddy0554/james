@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Services</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f7f7f7;
+}
+
+.services {
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+.services h1 {
+  text-align: center;
+  margin-bottom: 60px;
+  letter-spacing: 2px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+}
+
+/* CARD */
+.card {
+  background: #fff;
+  padding-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 20px;
+  color: #888;
+  font-size: 14px;
+}
+
+.card h2 {
+  margin: 0 20px 10px;
+  font-size: 20px;
+}
+
+.card p {
+  margin: 0 20px 15px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.card a {
+  margin: 0 20px;
+  text-decoration: underline;
+  color: black;
+  font-size: 14px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.btn {
+  padding: 18px 50px;
+  border: 2px solid #0f2f44;
+  background: transparent;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0f2f44;
+  color: #fff;
+}
+
+</style>
+</head>
+<body>
+<section class="services">
+  <h1>OUR SERVICES</h1>
+  <div id="services-container" class="grid"></div>
+</section>
+<script>
+const container = document.getElementById("services-container");
+
+const titles = [
+  "Custom Project",
+  "Personal Solution Planning",
+  "Expert Guidance Package",
+  "Strategy Development"
+];
+
+for (let i = 1; i <= 42; i++) {
+  const card = document.createElement("div");
+  card.className = "card";
+
+  const number = String(i).padStart(2, "0");
+
+  card.innerHTML = `
+    <img src="https://picsum.photos/400/300?random=${i}" alt="service">
+    <h3>${number}.</h3>
+    <h2>${titles[i % titles.length]}</h2>
+    <p>
+      We tailor our services to your unique needs. This package is designed
+      to address specific challenges or goals.
+    </p>
+    <a href="#">Show more</a>
+  `;
+
+  container.appendChild(card);
+}
+</script>
+   <div class="btn-container">
+    <button class="btn">Free Consultation</button>
+  </div>
+</body>
+</html>

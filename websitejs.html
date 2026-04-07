@@ -1,0 +1,1094 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>WIX</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      /* TOP BAR */
+      .top-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: #2321217e;
+        padding: 10px 30px;
+        border-bottom: 4px solid #0b2d3b;
+      }
+
+      /* LEFT LOGO */
+      .logo {
+        font-size: 32px;
+        font-weight: bold;
+        letter-spacing: 2px;
+      }
+
+      /* CENTER CONTENT */
+      .center-content {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        color: #f0e6e6;
+      }
+
+      /* ICONS */
+      .icons {
+        display: flex;
+        gap: 15px;
+        font-size: 20px;
+      }
+
+      /* TEXT */
+      .center-text {
+        font-size: 16px;
+      }
+
+      /* READ MORE */
+      .read-more {
+        text-decoration: underline;
+        cursor: pointer;
+      }
+
+      /* BUTTON */
+      .edit-btn {
+        background: black;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 768px) {
+        .center-text {
+          display: none;
+        }
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      /* NAVBAR */
+      .navbar {
+        background-color: #1b4a6b;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 50px;
+      }
+
+      /* LOGO */
+      .logo {
+        color: white;
+        font-size: 22px;
+        letter-spacing: 2px;
+        font-weight: bold;
+      }
+
+      /* MENU */
+      .nav-links {
+        display: flex;
+        align-items: center;
+      }
+
+      .nav-links a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-size: 16px;
+      }
+
+      /* HOVER EFFECT */
+      .nav-links a:hover {
+        text-decoration: underline;
+      }
+
+      /* LOGIN SECTION */
+      .login {
+        display: flex;
+        align-items: center;
+        color: white;
+        margin-left: 20px;
+      }
+
+      /* ICON */
+      .login-icon {
+        width: 30px;
+        height: 30px;
+        border: 2px solid white;
+        border-radius: 50%;
+        margin-right: 8px;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      /* HERO BACKGROUND */
+      .hero {
+        height: 100vh;
+        background: url("https://static.wixstatic.com/media/82fcd3_47a465bb9c6f4b52a0cc83f281806af8~mv2.jpg/v1/fill/w_2000,h_1099,al_c,q_90,enc_avif,quality_auto/82fcd3_47a465bb9c6f4b52a0cc83f281806af8~mv2.jpg")
+          no-repeat center/cover;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: zoomBg 8s ease-in-out infinite alternate;
+      }
+
+      /* BACKGROUND ZOOM */
+      @keyframes zoomBg {
+        0% {
+          background-size: 100%;
+        }
+        100% {
+          background-size: 110%;
+        }
+      }
+
+      /* CONTENT BOX */
+      .content-box {
+        background: rgba(255, 255, 255, 0.9);
+        padding: 50px;
+        width: 60%;
+        text-align: center;
+        opacity: 0;
+        transform: translateY(50px);
+        animation: fadeUp 1s ease forwards;
+      }
+
+      /* FADE + SLIDE UP */
+      @keyframes fadeUp {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* SMALL TEXT */
+      .content-box h4 {
+        font-weight: normal;
+        margin-bottom: 15px;
+        color: #333;
+        opacity: 0;
+        animation: fadeUp 1s ease forwards;
+        animation-delay: 0.3s;
+      }
+
+      /* BIG TITLE */
+      .content-box h1 {
+        font-size: 60px;
+        letter-spacing: 3px;
+        color: #1c2b36;
+        margin-bottom: 30px;
+        opacity: 0;
+        animation: fadeUp 1s ease forwards;
+        animation-delay: 0.6s;
+      }
+
+      /* BUTTON */
+      .content-box button {
+        padding: 12px 25px;
+        font-size: 16px;
+        border: 2px solid #1c2b36;
+        background: transparent;
+        cursor: pointer;
+        transition: 0.3s;
+        opacity: 0;
+        animation: fadeUp 1s ease forwards;
+        animation-delay: 0.9s;
+      }
+
+      .content-box button:hover {
+        background: #1c2b36;
+        color: white;
+        transform: scale(1.05);
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background-color: #f2f4f6;
+      }
+
+      .container {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        padding: 80px 50px;
+        gap: 30px;
+        flex-wrap: wrap;
+      }
+
+      .card {
+        width: 300px;
+        text-align: center;
+        padding: 20px;
+        transition:
+          transform 0.4s ease,
+          box-shadow 0.4s ease;
+      }
+
+      .card h2 {
+        font-size: 28px;
+        letter-spacing: 3px;
+        color: #1c2b39;
+        margin-bottom: 20px;
+      }
+
+      .card p {
+        font-size: 14px;
+        color: #444;
+        line-height: 1.7;
+        margin-bottom: 30px;
+      }
+
+      button {
+        padding: 12px 40px;
+        border: 1px solid #1c2b39;
+        background: transparent;
+        color: #1c2b39;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      /* Hover Effects */
+      button:hover {
+        background-color: #1c2b39;
+        color: white;
+      }
+
+      .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Fade animation */
+      .card {
+        opacity: 0;
+        transform: translateY(30px);
+        animation: fadeUp 1s ease forwards;
+      }
+
+      .card:nth-child(2) {
+        animation-delay: 0.3s;
+      }
+      .card:nth-child(3) {
+        animation-delay: 0.6s;
+      }
+
+      @keyframes fadeUp {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+      .about {
+        background: url("https://static.wixstatic.com/media/82fcd3_47a465bb9c6f4b52a0cc83f281806af8~mv2.jpg/v1/fill/w_2000,h_1099,al_c,q_90,enc_avif,quality_auto/82fcd3_47a465bb9c6f4b52a0cc83f281806af8~mv2.jpg")
+          no-repeat center center/cover;
+        height: 100vh;
+        position: relative;
+        font-family: "Arial", sans-serif;
+      }
+
+      .overlay {
+        background-color: rgba(230, 240, 245, 0.85); /* soft blue overlay */
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .content {
+        max-width: 700px;
+        text-align: center;
+        color: #2c3e50;
+        padding: 20px;
+      }
+
+      .content h1 {
+        font-size: 40px;
+        letter-spacing: 3px;
+        margin-bottom: 20px;
+      }
+
+      .content p {
+        font-size: 16px;
+        line-height: 1.8;
+        margin-bottom: 20px;
+        color: #4a5a67;
+      }
+
+      button {
+        padding: 12px 30px;
+        border: 2px solid #2c3e50;
+        background: transparent;
+        color: #2c3e50;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s ease;
+      }
+
+      button:hover {
+        background: #2c3e50;
+        color: #fff;
+      }
+
+      /* Animation */
+      .overlay {
+        opacity: 0;
+        transform: translateY(40px);
+        animation: fadeUp 1.2s ease forwards;
+      }
+
+      @keyframes fadeUp {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #f7f9fb;
+        padding: 40px;
+      }
+
+      /* Title */
+      .title {
+        text-align: center;
+        font-size: 40px;
+        letter-spacing: 3px;
+        margin-bottom: 60px;
+        color: #1c2b39;
+      }
+
+      /* Grid */
+      .container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 40px;
+      }
+
+      /* Card */
+      .card {
+        background: transparent;
+        text-align: left;
+        transition: 0.3s;
+      }
+
+      /* Image */
+      .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        margin-bottom: 20px;
+      }
+
+      /* Number */
+      .number {
+        color: #999;
+        font-size: 14px;
+        margin-bottom: 10px;
+      }
+
+      /* Title */
+      .card h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+        color: #1c2b39;
+      }
+
+      /* Text */
+      .card p {
+        font-size: 14px;
+        color: #555;
+        line-height: 1.7;
+        margin-bottom: 10px;
+      }
+
+      /* Show more */
+      .more {
+        font-size: 14px;
+        color: #1c2b39;
+        text-decoration: underline;
+        cursor: pointer;
+      }
+
+      /* Hover */
+      .card:hover img {
+        transform: scale(1.05);
+      }
+
+      .card img {
+        transition: 0.3s;
+      }
+
+      /* Animation */
+      .card {
+        opacity: 0;
+        transform: translateY(30px);
+        animation: fadeUp 0.5s forwards;
+      }
+
+      @keyframes fadeUp {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      /* Consultation Button Section */
+      .consultation {
+        display: flex;
+        justify-content: center;
+        margin-top: 0;
+      }
+
+      /* Button Style */
+      .consultation button {
+        padding: 15px 50px;
+        border: 1px solid #c6cdd3;
+        background: transparent;
+        color: #dee3e8;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      /* Hover Effect */
+      .consultation button:hover {
+        background-color: #d4dadf;
+        color: rgb(228, 229, 231);
+      }
+      .free-consultation {
+        margin-top: 0; /* or smaller value like 20px */
+      }
+      .clients {
+        padding: 100px 20px;
+        text-align: center;
+        background-color: #f5f5f5;
+        font-family: Arial, sans-serif;
+      }
+
+      .clients h2 {
+        font-size: 36px;
+        letter-spacing: 3px;
+        color: #1f3b4d;
+        margin-bottom: 80px;
+      }
+
+      .logo-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 80px;
+        flex-wrap: wrap;
+      }
+
+      .logo-container img {
+        max-width: 150px;
+        opacity: 0.5;
+        transition: 0.3s ease;
+        filter: grayscale(100%);
+      }
+
+      .logo-container img:hover {
+        opacity: 1;
+        filter: grayscale(0%);
+        transform: scale(1.05);
+      }
+      .testimonials {
+        background: #f5f5f5;
+        padding: 100px 20px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+      }
+
+      .testimonials h2 {
+        font-size: 36px;
+        letter-spacing: 3px;
+        color: #1f3b4d;
+        margin-bottom: 60px;
+      }
+
+      .slider {
+        position: relative;
+        max-width: 700px;
+        margin: auto;
+      }
+
+      .slide {
+        display: none;
+      }
+
+      .slide.active {
+        display: block;
+      }
+
+      .quote {
+        font-size: 20px;
+        color: #2c3e50;
+        margin-bottom: 20px;
+        line-height: 1.6;
+      }
+
+      .slide h4 {
+        color: #1f3b4d;
+        margin-bottom: 5px;
+      }
+
+      .slide span {
+        color: #555;
+      }
+
+      /* Arrows */
+      .arrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: transparent;
+        border: none;
+        font-size: 30px;
+        cursor: pointer;
+        color: #444;
+      }
+
+      .arrow.left {
+        left: -50px;
+      }
+
+      .arrow.right {
+        right: -50px;
+      }
+
+      /* Dots */
+      .dots {
+        margin-top: 40px;
+      }
+
+      .dot {
+        height: 10px;
+        width: 10px;
+        margin: 0 5px;
+        background: #bbb;
+        border-radius: 50%;
+        display: inline-block;
+        cursor: pointer;
+      }
+
+      .dot.active {
+        background: #333;
+      }
+      /* map*/
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      /* SECTION */
+      .consultation {
+        background: #1c4a67;
+        padding: 60px 20px;
+        text-align: center;
+        color: white;
+      }
+
+      /* TITLE */
+      .consultation h2 {
+        font-size: 36px;
+        letter-spacing: 2px;
+        margin-bottom: 40px;
+      }
+
+      /* MAP CONTAINER */
+      .map-container {
+        position: relative;
+        max-width: 900px;
+        margin: auto;
+        overflow: hidden;
+      }
+
+      /* MAP */
+      .map-container iframe {
+        width: 100%;
+        height: 350px;
+        border: none;
+        filter: grayscale(100%);
+      }
+
+      /* CARD */
+      .map-card {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: white;
+        color: black;
+        padding: 20px 30px;
+        border-radius: 10px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        text-align: center;
+      }
+
+      /* CLOSE BUTTON */
+      .close {
+        position: absolute;
+        top: 10px;
+        right: 15px;
+        cursor: pointer;
+        font-size: 18px;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 768px) {
+        .consultation h2 {
+          font-size: 24px;
+        }
+      }
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      /* FOOTER */
+      .footer {
+        background: #0c2d44;
+        color: #fff;
+        padding: 60px 80px;
+      }
+
+      .footer-container {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
+
+      /* LEFT */
+      .footer-left h3 {
+        letter-spacing: 2px;
+        margin-bottom: 20px;
+      }
+
+      .footer-left p {
+        line-height: 1.8;
+        color: #dcdcdc;
+      }
+
+      /* CENTER */
+      .footer-menu h3 {
+        margin-bottom: 20px;
+      }
+
+      .footer-menu ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      .footer-menu ul li {
+        margin-bottom: 10px;
+      }
+
+      .footer-menu ul li a {
+        text-decoration: none;
+        color: #dcdcdc;
+        transition: 0.3s;
+      }
+
+      .footer-menu ul li a:hover {
+        color: #fff;
+      }
+
+      /* RIGHT */
+      .footer-social h3 {
+        margin-bottom: 20px;
+      }
+
+      .icons i {
+        font-size: 18px;
+        margin-right: 15px;
+        cursor: pointer;
+        color: #dcdcdc;
+        transition: 0.3s;
+      }
+
+      .icons i:hover {
+        color: #fff;
+      }
+
+      .footer-bottom {
+        margin-top: 40px;
+        color: #dcdcdc;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 768px) {
+        .footer-container {
+          flex-direction: column;
+          gap: 40px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="top-bar">
+      <!-- LOGO -->
+      <div class="logo">WIX</div>
+
+      <!-- CENTER -->
+      <div class="center-content">
+        <div class="icons">💻 📱</div>
+
+        <div class="center-text">
+          Click edit and create your own amazing website
+        </div>
+
+        <div class="read-more">Read More</div>
+      </div>
+
+      <!-- BUTTON -->
+      <div class="edit-btn">Edit this site</div>
+    </div>
+
+    <div class="navbar">
+      <!-- LOGO -->
+      <div class="logo">JAMES CONSULTING</div>
+
+      <!-- MENU -->
+      <div class="nav-links">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="project.html">Projects</a>
+        <a href="pricing.html">Plans & Pricing</a>
+        <a href="tools&tips.html">Tools & Tips</a>
+        <a href="contact.html">Contact</a>
+
+        <!-- LOGIN -->
+        <div class="login">
+          <div class="login-icon"></div>
+          <span>Log In</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero">
+      <div class="content-box">
+        <h4>Developing Innovative Strategies</h4>
+        <h1>ACHIEVING GROWTH</h1>
+        <button>Free Consultation</button>
+      </div>
+    </div>
+    <section class="container">
+      <div class="card">
+        <h2>SERVICES</h2>
+        <p>
+          I'm a paragraph. Click here to add your own text and edit me. It’s
+          easy. Just click “Edit Text” or double click me to add your own
+          content and make changes to the font. I’m a great place for you to
+          tell a story.
+        </p>
+        <button onclick="showInfo('Services')">More Info</button>
+      </div>
+
+      <div class="card">
+        <h2>PROJECTS</h2>
+        <p>
+          I'm a paragraph. Click here to add your own text and edit me. It’s
+          easy. Just click “Edit Text” or double click me to add your own
+          content and make changes to the font. I’m a great place for you to
+          tell a story.
+        </p>
+        <button onclick="showInfo('Projects')">More Info</button>
+      </div>
+
+      <div class="card">
+        <h2>CLIENTS</h2>
+        <p>
+          I'm a paragraph. Click here to add your own text and edit me. It’s
+          easy. Just click “Edit Text” or double click me to add your own
+          content and make changes to the font. I’m a great place for you to
+          tell a story.
+        </p>
+        <button onclick="showInfo('Clients')">More Info</button>
+      </div>
+    </section>
+
+    <script>
+      function showInfo(section) {
+        alert("More information about " + section);
+      }
+    </script>
+    <br />
+    <section class="about">
+      <div class="overlay">
+        <div class="content">
+          <h1>ABOUT US</h1>
+
+          <p>
+            I'm a paragraph. Click here to add your own text and edit me. It’s
+            easy. Just click “Edit Text” or double click me to add your own
+            content and make changes to the font. Feel free to drag and drop me
+            anywhere you like on your page. I’m a great place for you to tell a
+            story and let your users know a little more about you.
+          </p>
+
+          <p>
+            This is a great space to write a long text about your company and
+            your services. You can use this space to go into a little more
+            detail about your company. Talk about your team and what services
+            you provide. Tell your visitors the story of how you came up with
+            the idea for your business and what makes you different from your
+            competitors. Make your company stand out and show your visitors who
+            you are.
+          </p>
+
+          <button>Learn More</button>
+        </div>
+      </div>
+    </section>
+    <h1 class="title">OUR SERVICES</h1>
+
+    <section id="container" class="container"></section>
+    <section id="container" class="container"></section>
+
+    <!-- ✅ Add this -->
+    <div class="consultation">
+      <button onclick="freeConsult()">Free Consultation</button>
+    </div>
+
+    <script>
+      const container = document.getElementById("container");
+
+      // Images (looped)
+      const images = [
+        "https://images.unsplash.com/photo-1503387762-592deb58ef4e",
+        "https://images.unsplash.com/photo-1492724441997-5dc865305da7",
+        "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+        "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+      ];
+
+      // Titles
+      const titles = [
+        "Custom Project",
+        "Personal Solution Planning",
+        "Expert Guidance Package",
+        "Business Strategy",
+        "Custom project",
+        "Personal Solution Planning",
+      ];
+
+      // Generate 42 cards
+      for (let i = 1; i <= 42; i++) {
+        const card = document.createElement("div");
+        card.classList.add("card");
+
+        card.style.animationDelay = i * 0.05 + "s";
+
+        const img = images[i % images.length];
+        const title = titles[i % titles.length];
+
+        card.innerHTML = `
+    <img src="${img}" alt="">
+    <div class="number">${String(i).padStart(2, "0")}.</div>
+    <h3>${title}</h3>
+    <p>
+      We tailor our services precisely to your unique requirements. 
+      This package is designed to deliver the best results.
+    </p>
+    <div class="more">Show more</div> `;
+
+        card.querySelector(".more").addEventListener("click", () => {
+          alert("More details about " + title);
+        });
+
+        container.appendChild(card);
+      }
+      function freeConsult() {
+        alert("Thank you! We will contact you soon.");
+      }
+    </script>
+    <section class="clients">
+      <h2>OUR CLIENTS</h2>
+
+      <div class="logo-container">
+        <img
+          src="C:\Users\APPLE\Downloads\Screenshot 2026-04-06 125425.png"
+          alt="keno"
+        />
+        <img src="logo2.png" alt="Lendo" />
+        <img src="logo3.png" alt="DMG" />
+        <img src="logo4.png" alt="Athos" />
+      </div>
+    </section>
+    <hr />
+    <section class="testimonials">
+      <h2>TESTIMONIALS</h2>
+
+      <div class="slider">
+        <button class="arrow left" onclick="prevSlide()">&#10094;</button>
+
+        <div class="slides">
+          <div class="slide active">
+            <p class="quote">
+              “I'm a testimonial. Click to edit me and add text that <br />says
+              something nice about you and your services.”
+            </p>
+            <h4>Project Manager</h4>
+            <span>Dora Bridges</span>
+          </div>
+
+          <div class="slide">
+            <p class="quote">
+              “I'm a testimonial. Click to edit me and add text that <br />says
+              something nice about you and your services.”
+            </p>
+            <h4>Operations Manager</h4>
+            <span>Sima Patel</span>
+          </div>
+
+          <div class="slide">
+            <p class="quote">
+              “I'm a testimonial. Click to edit me and add text that<br />
+              says something nice about you and your services.”
+            </p>
+            <h4>Project Manager</h4>
+            <span>Dora Bridges</span>
+          </div>
+        </div>
+
+        <button class="arrow right" onclick="nextSlide()">&#10095;</button>
+      </div>
+
+      <div class="dots">
+        <span onclick="goToSlide(0)" class="dot active"></span>
+        <span onclick="goToSlide(1)" class="dot"></span>
+        <span onclick="goToSlide(2)" class="dot"></span>
+      </div>
+    </section>
+    <script>
+      let currentSlide = 0;
+      const slides = document.querySelectorAll(".slide");
+      const dots = document.querySelectorAll(".dot");
+
+      function showSlide(index) {
+        slides.forEach((slide, i) => {
+          slide.classList.remove("active");
+          dots[i].classList.remove("active");
+        });
+
+        slides[index].classList.add("active");
+        dots[index].classList.add("active");
+      }
+
+      function nextSlide() {
+        currentSlide = (currentSlide + 1) % slides.length;
+        showSlide(currentSlide);
+      }
+
+      function prevSlide() {
+        currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+        showSlide(currentSlide);
+      }
+
+      function goToSlide(index) {
+        currentSlide = index;
+        showSlide(currentSlide);
+      }
+
+      /* Optional Auto Slide */
+      setInterval(nextSlide, 5000);
+    </script>
+    <section class="consultation">
+      <h2>GET A FREE CONSULTATION</h2>
+
+      <div class="map-container">
+        <!-- MAP (Kadapa) -->
+        <iframe
+          src="https://www.google.com/maps?q=Kadapa,Andhra%20Pradesh&z=14&output=embed"
+        >
+        </iframe>
+
+        <!-- POPUP CARD -->
+        <div class="map-card" id="card">
+          <div class="close" onclick="closeCard()">✕</div>
+          <h4>JAMES CONSULTING</h4>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      function closeCard() {
+        document.getElementById("card").style.display = "none";
+      }
+    </script>
+
+    <script>
+      function closeCard() {
+        document.querySelector(".map-card").style.display = "none";
+      }
+    </script>
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- LEFT -->
+        <div class="footer-left">
+          <h3>JAMES CONSULTING</h3>
+          <p>
+            500 Terry Francine Street,<br />
+            San Francisco, CA 94158<br />
+            Mail: info@mysite.com<br />
+            Tel: 123-456-7890
+          </p>
+        </div>
+
+        <!-- CENTER -->
+        <div class="footer-menu">
+          <h3>MENU</h3>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Plans & Pricing</a></li>
+            <li><a href="#">Tools & Tips</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="footer-social">
+          <h3>SOCIALS</h3>
+          <div class="icons">
+             <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+
+          </div>
+
+          <div class="footer-bottom">
+            <p>
+              © 2035 by JAMES CONSULTING.<br />
+              Powered and secured by Wix
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
